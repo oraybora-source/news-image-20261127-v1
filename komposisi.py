@@ -128,14 +128,14 @@ def main():
          "Aramco's Jazan refinery hit; 1 Nepali worker killed.", "Reuters · Saudi Energy Ministry", None, 0.65, 0.45),
         ("S03", "03-kuwait.png", "Two Italians killed in Kuwait", "IRAN DENIES",
          "Drones hit a radar post. Iran denies blame.", "Reuters · CNN", "CLAIM", 0.55, 0.5),
-        ("S04", "04-storm.png", "Storm grounds Macy's parade", "100 YEARS",
-         "Thanksgiving storm floods the US; parade postponed.", "AP · BBC", None, 0.5, 0.6),
+        ("S04", "04-storm.png", "Storm grounds Macy's parade", "POSTPONED",
+         "Storm postpones Macy's parade, a first in 100 years.", "AP · BBC", None, 0.5, 0.5),
         ("S05", "05-myanmar.png", "Myanmar refuses ICJ ruling", "REFUSES",
          "Myanmar will not follow parts of the ICJ ruling.", "BBC", None, 0.45, 0.65),
         ("S06", "06-argentina.png", "Argentina bans money printing", "NO PRINTING",
-         "The central bank may no longer print money.", "Al Jazeera", None, 0.5, 0.55),
+         "Central bank banned from printing money.", "Al Jazeera", None, 0.5, 0.55),
         ("S08", "07-fcc.png", "Judge blocks FCC on ABC", "BLOCKED",
-         "A judge stops an early FCC review of ABC's licence.", "AP", None, 0.55, 0.6),
+         "A judge stops an early FCC review of ABC's licence.", "AP", None, 0.42, 0.5),
     ]
     CW, CH = 467, 154
     y0 = 392
@@ -185,7 +185,7 @@ def main():
 
     # ---------- daftar + date check ----------
     fy = 906
-    for teks, sid in (("Nepal mourns its citizen killed in the Saudi strikes; 3 more hurt. — ANI", "S07"),
+    for teks, sid in (("Nepal mourns its citizen killed in the Jazan refinery attack; 3 more hurt. — ANI", "S07"),
                       ("Huw Edwards gives his first interviews since his conviction. — BBC", "S09")):
         baris, _ = ukur(d, teks, "daftar", W - 2 * M, maks_baris=1)
         y1 = fy
